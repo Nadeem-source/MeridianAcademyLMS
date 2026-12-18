@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Academy LMS",
+  "description": "Modern Online Learning Management System powered by React, Google Sheets, and Google Apps Script.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
